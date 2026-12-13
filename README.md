@@ -1,7 +1,7 @@
 # base64_encode_decode
 
 
-### base64_encode and base64_decode with node js
+### base64Encode and base64Decode with node js
 
 Install package with npm 
 
@@ -16,14 +16,14 @@ Usage
 CommonJS syntax
 
 ```sh
-const {base64_encode, base64_decode} = require('@micheledef/base64_encode_decode');
+const { base64Encode, base64Decode } = require('@micheledef/base64_encode_decode');
 
 let data = "Hello World";
-let encode = base64_encode(data);
+let encode = base64Encode(data);
 console.log(encode);
 //output SGVsbG8gV29ybGQ=
 
-let decode = base64_decode(encode);
+let decode = base64Decode(encode);
 console.log(decode);
 //output Hello World
 ```
@@ -31,14 +31,14 @@ console.log(decode);
 Module syntax
 
 ```sh
-import { base64_encode, base64_decode } from '@micheledef/base64_encode_decode';
+import { base64Encode, base64Decode } from '@micheledef/base64_encode_decode';
 
 let data = 'Hello World';
-let encode = base64_encode(data);
+let encode = base64Encode(data);
 console.log(encode);
 //output SGVsbG8gV29ybGQ=
 
-let decode = base64_decode(encode);
+let decode = base64Decode(encode);
 console.log(decode);
 //output Hello World
 ```
